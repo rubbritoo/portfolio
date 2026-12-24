@@ -1,0 +1,6 @@
+.DS_Store
+# currículos: ficam só no site
+site/arquivos/
+# cena 3D da ILUMI Studio: fora até o ok do estúdio
+site/ilumi-cena.js
+site/three.module.min.js
