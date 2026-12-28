@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nuvem de Açúcar, marca e mascote em movimento | Rubens Brito</title>
+<meta name="description" content="A mascote da Nuvem de Açúcar anda com a rolagem, come o cookie e volta para o logo. Marca e animação de Rubens Brito, com SVG e GSAP.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://rubensbrito.com.br/projetos/nuvem-de-acucar">
+<meta name="author" content="Rubens Brito">
+<meta property="og:site_name" content="Rubens Brito">
+<meta property="og:url" content="https://rubensbrito.com.br/projetos/nuvem-de-acucar">
+<meta property="og:title" content="Nuvem de Açúcar, marca e mascote em movimento | Rubens Brito">
+<meta property="og:description" content="A mascote da Nuvem de Açúcar anda com a rolagem, come o cookie e volta para o logo. Marca e animação de Rubens Brito, com SVG e GSAP.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://rubensbrito.com.br/img/capa-nuvem-de-acucar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CreativeWork","@id":"https://rubensbrito.com.br/projetos/nuvem-de-acucar#projeto","url":"https://rubensbrito.com.br/projetos/nuvem-de-acucar","name":"Nuvem de Açúcar: marca e mascote em movimento","description":"A mascote da Nuvem de Açúcar anda com a rolagem, come o cookie e volta para o logo. Marca e animação de Rubens Brito, com SVG e GSAP.","image":"https://rubensbrito.com.br/img/capa-nuvem-de-acucar.jpg","inLanguage":"pt-BR","contributor":{"@type":"Person","@id":"https://rubensbrito.com.br/#rubens","name":"Rubens Brito","url":"https://rubensbrito.com.br/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://rubensbrito.com.br/"},{"@type":"ListItem","position":2,"name":"Projetos","item":"https://rubensbrito.com.br/#projetos"},{"@type":"ListItem","position":3,"name":"Nuvem de Açúcar","item":"https://rubensbrito.com.br/projetos/nuvem-de-acucar"}]}]}</script>
+<link rel="icon" href="nuvem/icone.svg" type="image/svg+xml">
+<link rel="preload" href="nuvem/andika-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="nuvem/nuvem.css?v=1">
+<script src="nuvem/gsap.min.js?v=1" defer></script>
+<script src="nuvem/ScrollTrigger.min.js?v=1" defer></script>
+<script src="nuvem/pecas.js?v=1" defer></script>
+<script src="nuvem/mascote.js?v=1" defer></script>
+<script src="nuvem/pagina.js?v=1" defer></script>
+</head>
+<body>
+<a class="pula" href="#por-dentro">Pular a caminhada</a>
+<header class="topo">
+  <a href="../">Rubens Brito</a>
+  <a href="#por-dentro">Por dentro do passo</a>
+</header>
+<main>
+  <section class="historia" id="historia" aria-label="A caminhada da mascote">
+    <div class="palco">
+      <svg id="cena" role="img" aria-label="A mascote da Nuvem de Açúcar, uma nuvem de tênis que segura um cookie mordido, em pé sobre as letras do logo"></svg>
+      <noscript><img class="sem-js" src="nuvem/logo.svg" alt="Logo da Nuvem de Açúcar: uma nuvem de tênis segura um cookie mordido, em pé sobre as letras" width="1050" height="1250"></noscript>
+      <div class="falas">
+        <div class="fala" data-fala="0">
+          <h1>A mascote da Nuvem de Açúcar saiu do logo para andar</h1>
+          <p>Marca, letras e mascote desenhadas por Rubens Brito para a loja Nuvem de Açúcar.</p>
+          <p class="dica">Role para ela dar o primeiro passo.</p>
+          <p class="quieta">Seu sistema pede menos movimento, então ela fica parada aqui. Em “Por dentro do passo”, o botão liga a caminhada.</p>
+        </div>
+        <div class="fala" data-fala="1">
+          <h2>O passo é seu</h2>
+          <p>Pare de rolar e ela para. Volte e ela anda de ré. O pé no chão não escorrega: o corpo avança a mesma distância que a perna recua.</p>
+        </div>
+        <div class="fala" data-fala="2">
+          <h2>Faltavam quatro mordidas</h2>
+          <p>No logo, o cookie já aparece mordido. Aqui ela termina. A cada mordida o contorno é refeito com a mesma espessura do desenho.</p>
+        </div>
+        <div class="fala" data-fala="3">
+          <h2>Sem cookie, não tem logo</h2>
+          <p>Outro chega rolando, inteiro. A primeira mordida deixa nele a marca do desenho original.</p>
+        </div>
+        <div class="fala" data-fala="4">
+          <h2>As letras sentem o peso</h2>
+          <p>Cada uma afunda quando o pé apoia e volta quando ele sai. No último passo, tudo está de novo no lugar do logo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dentro" id="por-dentro" tabindex="-1">
+    <div class="dentro-texto">
+      <h2>Por dentro do passo</h2>
+      <p>O logo era um desenho parado. Foi separado em corpo, braço, tênis, letras e cookie. As pernas não são desenho: são curvas recalculadas a cada quadro, do quadril até o tênis.</p>
+      <form class="controles" id="controles">
+        <label class="marca"><input type="checkbox" id="articulacoes" checked> Mostrar articulações</label>
+        <div class="ritmo">
+          <label for="ritmo">Ritmo</label>
+          <output id="ritmo-valor" for="ritmo">80 passos por minuto</output>
+          <input type="range" id="ritmo" min="20" max="180" step="5" value="80">
+        </div>
+        <button type="button" id="parar">Parar a caminhada</button>
+      </form>
+    </div>
+    <svg id="esteira" role="img" aria-label="A mascote andando no lugar, com quadril, joelho e tornozelo marcados"></svg>
+  </section>
+
+  <section class="ficha" aria-labelledby="ficha-t">
+    <h2 id="ficha-t">Como o movimento foi construído</h2>
+    <dl>
+      <div><dt>Dois desenhos de tênis</dt><dd>Os mesmos do logo. O de sola curva entra quando o pé empurra o chão; o outro, quando o calcanhar chega.</dd></div>
+      <div><dt>A pose do logo é um quadro do passo</dt><dd>A caminhada começa e termina nela, sem corte. Por isso o logo final é o mesmo do início.</dd></div>
+      <div><dt>Mola nas letras</dt><dd>O peso do pé empurra, a mola devolve. Toque em uma letra do logo para testar.</dd></div>
+      <div><dt>Movimento reduzido</dt><dd>Quem desliga animações no sistema vê o logo parado, com os textos em sequência, e decide se quer ligar a caminhada.</dd></div>
+      <div><dt>Ferramentas</dt><dd>SVG, JavaScript, GSAP e ScrollTrigger. Sem vídeo e sem imagem em pixel.</dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="rodape">
+  <p>Marca, mascote, animação e página de Rubens Brito, UI/UX e web designer em Salvador.</p>
+  <nav aria-label="Rubens Brito">
+    <a href="../galeria">Ver a galeria de projetos</a>
+    <a href="https://www.linkedin.com/in/rubbritoo/">LinkedIn de Rubens</a>
+  </nav>
+</footer>
+</body>
+</html>

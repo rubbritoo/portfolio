@@ -11,6 +11,7 @@ Site com projetos de web design e design gráfico, em português e inglês.
 - Página inicial, galeria com filtros, currículo e páginas de projeto, cada uma com versão em inglês
 - HTML, CSS e JavaScript, sem framework
 - Parede de trabalhos animada na abertura, que leva à seção de sites conforme a rolagem
+- [Nuvem de Açúcar](https://rubensbrito.com.br/projetos/nuvem-de-acucar): mascote animada com GSAP e ScrollTrigger, que anda conforme a rolagem. Código em `site/projetos/nuvem/`
 - Botões para pausar as animações e respeito à opção de movimento reduzido do sistema
 - Imagens em WebP e fontes servidas pelo próprio site
 - Cabeçalhos de segurança (CSP e HSTS) no `.htaccess`
@@ -46,4 +47,4 @@ Os PDFs do currículo e a cena 3D da ILUMI Studio ficam só no site. Sem ela, o 
 
 O código e os textos são de Rubens Brito. As peças, marcas e fotos pertencem aos respectivos clientes e aparecem aqui só para mostrar o trabalho. Parte delas foi feita em parceria com a Moketo Marketing e a Softwell. Não reutilize sem autorização.
 
-A fonte Archivo é distribuída sob a SIL Open Font License.
+As fontes Archivo e Andika são distribuídas sob a SIL Open Font License. O GSAP segue a licença padrão da GreenSock.
