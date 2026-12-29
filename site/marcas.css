@@ -1,0 +1,366 @@
+/* marcas e campanhas: um cliente por vez; texto à esquerda, cards da mesma altura e, no fundo, a
+   cor dele */
+.campanhas {
+  --col: clamp(24px, 6vw, 120px);
+  --alt: min(42vw, 720px, calc(100svh - 368px));
+  display: block;
+  position: relative;
+  z-index: 2;
+  padding: 0;
+  text-align: left;
+  color: #111;
+}
+
+.campanhas .palco-m {
+  position: relative;
+  height: 100vh;
+  min-height: 560px;
+  overflow: clip;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: clamp(28px, 5vh, 52px);
+  padding-top: clamp(92px, 13vh, 128px);
+}
+
+/* sobe em cima do branco do zoom: a cena é a mesma, sem borda entre as duas */
+.campanhas.anda {
+  margin-top: -195vh;
+  pointer-events: none;
+}
+
+.anda .palco-m {
+  position: sticky;
+  top: 0;
+}
+
+.anda .palco-m.vivo {
+  pointer-events: auto;
+}
+
+.campanhas .fundo {
+  position: absolute;
+  inset: 0;
+  background: url(arte/grao.png?2) 0 0/300px #e8e8e8;
+}
+
+.cima {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin: 0 var(--col);
+}
+
+.ditos {
+  display: grid;
+}
+
+.dito {
+  grid-area: 1/1;
+  visibility: hidden;
+}
+
+.dito.on {
+  visibility: visible;
+}
+
+.dito p {
+  font-size: var(--t4);
+  line-height: 1.45;
+}
+
+.dito h3 {
+  margin: 8px 0 22px;
+  font-size: var(--t2);
+  line-height: 1.15;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+.dito h3 span {
+  display: block;
+}
+
+.dito h3 span:first-child {
+  width: max-content;
+}
+
+.dito .botao {
+  height: 44px;
+  background: #111;
+  color: #fff;
+}
+
+.dito .botao:hover {
+  background: #3a3a3a;
+}
+
+.dito .botao:active {
+  background: #000;
+}
+
+.passa-m {
+  flex: none;
+  display: flex;
+  gap: 8px;
+  transition: opacity 0.3s;
+}
+
+.vazio .passa-m {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.passa-m .aro-seta[aria-disabled=true] {
+  opacity: 0.3;
+  cursor: default;
+  pointer-events: none;
+}
+
+.campanhas .janela {
+  position: relative;
+  padding: 0 var(--col);
+}
+
+.cartas {
+  display: grid;
+  align-items: start;
+  justify-items: start;
+}
+
+.cliente {
+  grid-area: 1/1;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  width: max-content;
+  visibility: hidden;
+}
+
+.cliente:first-child {
+  visibility: visible;
+}
+
+.anda .cliente {
+  will-change: transform;
+}
+
+.carta {
+  flex: none;
+  height: var(--alt);
+  border-radius: var(--raio);
+  overflow: hidden;
+}
+
+.carta img {
+  display: block;
+  width: auto;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carta.filme {
+  position: relative;
+  width: min(calc(var(--alt)*1.778), calc(100vw - var(--col)*2));
+  overflow: visible;
+}
+
+.filme a {
+  display: block;
+  height: 100%;
+  border-radius: var(--raio);
+  overflow: hidden;
+}
+
+.filme video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.filme .pausa {
+  right: 10px;
+  bottom: 10px;
+  background: #fff;
+  color: #111;
+}
+
+.filme .pausa:hover {
+  background: #dcdcdc;
+}
+
+.carta:focus-visible,
+.filme a:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 3px;
+}
+
+/* todos os cards com a mesma altura, alinhados em cima e embaixo; a largura segue a arte, sem
+   cortar. No mouse o card inclina */
+.carta {
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .carta:is(:hover, :focus-visible) {
+    position: relative;
+    z-index: 1;
+    transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) scale(1.03);
+  }
+
+  .carta:hover {
+    transition-duration: 0.18s;
+  }
+
+  .pega .carta {
+    transform: none !important;
+  }
+}
+
+.anda .palco-m {
+  touch-action: pan-y;
+}
+
+.anda .janela {
+  cursor: grab;
+}
+
+.pega,
+.pega * {
+  cursor: grabbing !important;
+  user-select: none;
+}
+
+.troca .cliente {
+  visibility: hidden;
+}
+
+.troca .janela {
+  overflow-x: auto;
+}
+
+@media (max-width: 760px) {
+  .campanhas {
+    --col: 24px;
+    --alt: min(87vw, calc(100svh - 340px));
+  }
+
+  .campanhas .palco-m {
+    gap: 32px;
+    padding-top: 112px;
+  }
+
+  .cliente {
+    gap: 10px;
+  }
+
+  .passa-m {
+    gap: 6px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+  }
+
+  .dito {
+    align-self: end;
+  }
+
+  .passa-m .aro-seta {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (max-height: 640px) {
+  .campanhas .palco-m {
+    gap: 22px;
+    padding-top: 80px;
+  }
+
+  .dito h3 {
+    margin: 4px 0 14px;
+    font-size: 28px;
+  }
+
+  .campanhas {
+    --alt: calc(100svh - 272px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carta,
+  .carta:is(:hover, :focus-visible) {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* celular e tablet: painéis presos com rolagem do aparelho. A seção sobe quando o zoom da frase
+   termina */
+.campanhas.pilha-m {
+  margin-top: -100vh;
+}
+
+.painel-m {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  min-height: 560px;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(24px, 4vh, 40px);
+  justify-content: center;
+  padding: 76px 0 40px;
+  background-image: url(arte/grao.png?2);
+  background-size: 300px;
+}
+
+.painel-m:not(:last-child) {
+  margin-bottom: 12vh;
+}
+
+.painel-m .dito {
+  margin: 0 var(--col);
+  align-self: flex-start;
+}
+
+.painel-m .cliente {
+  visibility: visible;
+}
+
+.trilho {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--col);
+  scrollbar-width: none;
+}
+
+.trilho::-webkit-scrollbar {
+  display: none;
+}
+
+.trilho .cliente {
+  padding: 4px var(--col);
+}
+
+.trilho .carta {
+  scroll-snap-align: start;
+}
+
+.trilho:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: -2px;
+}
+
+@media (max-height: 700px) {
+  .painel-m {
+    padding-bottom: calc(16px + var(--barra));
+  }
+}

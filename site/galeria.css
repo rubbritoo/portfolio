@@ -1,0 +1,323 @@
+/* Galeria: mesma letra, fundo, menu e botões do resto. Movimento e peças vêm intactos de site.js. */
+:root {
+  --ink: #111;
+  --soft: #4d4d4d;
+  --petrol: #111;
+  --stage: #dcdcdc;
+  --caixa: #1f1f1f;
+}
+
+body {
+  font: 400 16px/1.5 "General Sans", Arial, sans-serif;
+  background: #e8e8e8;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2 {
+  font-family: "General Sans", Arial, sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+.palco,
+.rot {
+  background: none;
+}
+
+.novo-topo {
+  position: fixed;
+  inset: 20px 20px auto;
+  z-index: 9;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  pointer-events: none;
+}
+
+.novo-topo > * {
+  pointer-events: auto;
+}
+
+.menu {
+  width: 220px;
+  background: var(--caixa);
+  color: #fff;
+  border-radius: 8px;
+}
+
+.menu a,
+.novo-topo a {
+  text-decoration: none;
+}
+
+.menu summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 44px;
+  padding: 0 16px;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.menu summary i {
+  width: 16px;
+  height: 8px;
+  border: solid currentColor;
+  border-width: 1.5px 0;
+  transition: height 0.2s;
+}
+
+.menu summary:hover i {
+  height: 11px;
+}
+
+[open] summary i {
+  height: 1.5px;
+  border-bottom: 0;
+}
+
+.menu nav {
+  display: grid;
+  padding: 4px 0 10px;
+}
+
+.menu nav a {
+  padding: 10px 16px;
+  color: #c9c9c9;
+}
+
+.menu nav a:hover {
+  color: #fff;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 8px;
+  background: var(--caixa);
+  color: #fff;
+  font-size: 14px;
+}
+
+.botao:hover {
+  background: #3a3a3a;
+}
+
+.claro {
+  background: #fff;
+  color: #111;
+}
+
+.claro:hover {
+  background: #dcdcdc;
+}
+
+.cabeca {
+  padding-top: 128px;
+}
+
+.cabeca h1 {
+  font-size: 56px;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+}
+
+.filtros button {
+  font-size: 16px;
+}
+
+.filtros button[aria-pressed=true] {
+  font-weight: 500;
+}
+
+.marcaf select {
+  background: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 12px;
+  font-size: 14px;
+}
+
+.troca-modo,
+.para,
+.sair a,
+.barra button,
+.barra a {
+  font: 400 14px/1 "General Sans", Arial, sans-serif;
+  border-radius: 8px;
+}
+
+.troca-modo,
+.para {
+  background: var(--caixa);
+  min-height: 44px;
+  padding: 0 18px;
+}
+
+.troca-modo:hover,
+.para:hover {
+  background: #3a3a3a;
+}
+
+.aro img,
+.parede a,
+.parede img {
+  border-radius: 8px;
+}
+
+.parede a {
+  background: none;
+}
+
+.aro figcaption,
+.rot b {
+  font-weight: 500;
+}
+
+@media (max-width: 760px) {
+  .novo-topo {
+    inset: 12px 12px auto;
+  }
+
+  .menu {
+    width: 190px;
+  }
+
+  .acoes .claro {
+    display: none;
+  }
+
+  .cabeca {
+    padding-top: 88px;
+  }
+
+  .cabeca h1 {
+    font-size: 38px;
+  }
+}
+
+.cabeca {
+  gap: 16px 32px;
+}
+
+.sair {
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--caixa);
+  box-shadow: none;
+}
+
+.sair > * {
+  font: 400 14px/1.1 "General Sans", Arial, sans-serif;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 0;
+}
+
+.sair > :hover {
+  background: #3a3a3a;
+}
+
+.sair > :active,
+.troca-modo:active,
+.para:active {
+  background: #000;
+}
+
+/* controles da galeria em branco; o preto fica com a navegação do topo */
+.troca-modo,
+.sair {
+  background: #fff;
+}
+
+.troca-modo,
+.sair > * {
+  color: #111;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+:is(.troca-modo, .sair > *):hover {
+  background: #dcdcdc;
+}
+
+:is(.troca-modo, .sair > *):active {
+  background: #cfcfcf;
+}
+
+:is(.troca-modo, .sair > *):focus-visible {
+  outline: 2px solid #111;
+  outline-offset: -5px;
+}
+
+.sair > * {
+  background: none;
+}
+
+@media (max-width: 760px) {
+  .sair > * {
+    font-size: 14px;
+    padding: 0 12px;
+    white-space: nowrap;
+  }
+
+  .sair .ir-contato {
+    display: none;
+  }
+}
+
+/* pausa: só o ícone do banner; o texto continua para o leitor de tela */
+.sair .para {
+  display: grid;
+  place-items: center;
+  place-content: center;
+  width: 44px;
+  padding: 0;
+  font-size: 0;
+}
+
+.sair .para::before {
+  content: "";
+  width: 10px;
+  height: 12px;
+  border: solid currentColor;
+  border-width: 0 3px;
+  box-sizing: border-box;
+}
+
+.sair .para[data-off]::before {
+  border: 0;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.so-cel {
+  display: none !important;
+}
+
+@media (max-width: 760px) {
+  .menu nav .so-cel {
+    display: block !important;
+  }
+}
+
+.filtros button:disabled {
+  opacity: 0.35;
+  cursor: default;
+  text-decoration: none;
+}

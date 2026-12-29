@@ -4,3 +4,5 @@ site/arquivos/
 # cena 3D da ILUMI Studio: fora até o ok do estúdio
 site/ilumi-cena.js
 site/three.module.min.js
+# General Sans: fica só no site até confirmar se a licença permite redistribuir os arquivos
+site/fonts/GeneralSans-*

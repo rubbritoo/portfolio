@@ -1,0 +1,44 @@
+# Rubens Brito
+
+> Portfólio de Rubens Brito, UI/UX e web designer em Salvador, Bahia. Sites, interfaces, identidade visual e campanhas. Todas as páginas têm versão em inglês em https://rubensbrito.com.br/en/.
+
+## Páginas
+
+- [Rubens Brito, UI/UX e web designer](https://rubensbrito.com.br/): Portfólio de Rubens Brito, UI/UX e web designer em Salvador, Bahia: interfaces, sites em WordPress, identidade visual e campanhas. Veja os projetos.
+- [Sites desenhados e montados por Rubens Brito, web designer](https://rubensbrito.com.br/todos): Os dez sites desenhados e montados por Rubens Brito: ILUMI Studio, OMR Viagens, Lastrea, ARQTL, GLZ, Livemax, Kynsei e outros. Abra cada projeto.
+- [Galeria de trabalhos de design](https://rubensbrito.com.br/galeria): 305 trabalhos de web, identidade visual, convites, embalagem e redes sociais em uma parede curva que gira. Filtre por tipo ou por marca.
+- [Currículo de Rubens Brito, UI/UX e web designer](https://rubensbrito.com.br/curriculo): Experiência, competências e formação de Rubens Brito: sites em WordPress e Elementor, interface, identidade visual e campanhas. Veja ou baixe em PDF.
+- [Privacidade](https://rubensbrito.com.br/privacidade): Quais dados este portfólio recebe, por que ele não usa cookies e como pedir a Rubens Brito para corrigir ou apagar os seus dados.
+
+## Projetos
+
+- [Adornie: Convites e promoções](https://rubensbrito.com.br/projetos/adornie): Convites e promoções. Loja de decoração com agenda cheia de eventos. Cada convite ganha um clima próprio, do rosa do curso de automaquiagem à ilustração do…
+- [Adriana Freitas: Página do curso Voz e Presença](https://rubensbrito.com.br/projetos/adriana-freitas): Página do curso Voz e Presença. Página de um curso online de comunicação. O azul e o verde acendem sobre o fundo escuro, os botões brilham de leve e uma…
+- [Archflow](https://rubensbrito.com.br/projetos/archflow): Campanha de redes sociais para arquitetos. A Archflow cuida do financeiro de escritórios de arquitetura.
+- [ARQTL: Site do escritório de arquitetura](https://rubensbrito.com.br/projetos/arqtl): Site do escritório de arquitetura. As fotos dos projetos ocupam quase tudo. A página inicial é uma só imagem em tela cheia, com o menu por cima, e os…
+- [Baden e Kohler](https://rubensbrito.com.br/projetos/baden-e-kohler): Campanhas, convite e jornal de ofertas. O grupo reúne a Baden Banho e a loja Kohler by Baden.
+- [CDM Tecnologia](https://rubensbrito.com.br/projetos/cdm-tecnologia): Conteúdo sobre segurança em condomínios. Portaria remota, reconhecimento facial e monitoramento explicados para síndicos.
+- [Cobertratil: Apresentação comercial e cartão](https://rubensbrito.com.br/projetos/cobertratil): Apresentação comercial e cartão. Coberturas fixas e retráteis de alto padrão. A apresentação comercial em preto e branco conduz da história da empresa até…
+- [Compuwise](https://rubensbrito.com.br/projetos/compuwise): Redes sociais, painel e materiais da marca. Empresa de tecnologia para gestão e vendas.
+- [Daparede: Catálogo, caixa de amostras e campanhas](https://rubensbrito.com.br/projetos/daparede): Catálogo, caixa de amostras e campanhas. Revestimentos de parede precisam ser tocados e comparados.
+- [DENFA: Campanhas e apresentações de produto](https://rubensbrito.com.br/projetos/denfa): Campanhas e apresentações de produto. Vasos sanitários inteligentes têm muitas funções para explicar.
+- [DOMO: Campanhas de iluminação e CASACOR](https://rubensbrito.com.br/projetos/domo): Campanhas de iluminação e CASACOR. Loja de iluminação decorativa. As fotos são escuras para a luz de cada peça aparecer, e a participação na CASACOR Paraná…
+- [FQ Arquitetura](https://rubensbrito.com.br/projetos/fq-arquitetura): Identidade visual e manual de marca. Identidade para um escritório de arquitetura.
+- [GLZ Engenharia: Site da construtora](https://rubensbrito.com.br/projetos/glz-engenharia): Site da construtora. Site da construtora GLZ, de Curitiba. As obras abrem a página em tela cheia.
+- [Hugo Belchior](https://rubensbrito.com.br/projetos/hugo-belchior): Site de página única para um psicólogo. Site de página única com atendimento, primeira sessão, formação, etapas do tratamento, dúvidas e uma carta ao…
+- [ILUMI Studio: Site animado com estrela 3D](https://rubensbrito.com.br/projetos/ilumi-studio): Site animado com estrela 3D. Site do estúdio que divido com Amós, responsável pela marca e pela direção de arte.
+- [Kynsei: Site e redes sociais](https://rubensbrito.com.br/projetos/kynsei): Site e redes sociais. Site institucional da marca de materiais para persianas, com uma página para cada tipo de produto, e uma série de posts sobre tecidos…
+- [Lastrea: Site conceitual com simulador de carga](https://rubensbrito.com.br/projetos/lastrea): Site conceitual com simulador de carga. Projeto conceitual para uma empresa fictícia de teste de carga em guindastes.
+- [Livemax: Site, convites e campanhas](https://rubensbrito.com.br/projetos/livemax): Site, convites e campanhas. Loja de automação e home cinema em Curitiba. O site organiza as soluções em blocos grandes, com título forte sobre fundo preto.
+- [MAG: Site, apresentação e convites](https://rubensbrito.com.br/projetos/mag): Site, apresentação e convites. Curadoria de acabamentos para arquitetos e construtoras.
+- [Mercado do Alarme](https://rubensbrito.com.br/projetos/mercado-do-alarme): Campanhas e redes sociais em amarelo e preto. Rede de lojas de segurança eletrônica que anuncia produto novo toda semana.
+- [Montrelux](https://rubensbrito.com.br/projetos/montrelux): Padrão gráfico em brindes, cartões e apresentação. A marca de vidros tem um padrão gráfico preto e branco que passa de um objeto para outro sem perder a…
+- [Nuvem de Açúcar](https://rubensbrito.com.br/projetos/nuvem-de-acucar): Marca, letras e mascote para a loja Nuvem de Açúcar. A nuvem sai do logo, come o cookie e volta para as letras.
+- [OMR Viagens](https://rubensbrito.com.br/projetos/omr-viagens): Site, formulários de orçamento e programa de pontos. A OMR vende passagens, hotéis, carros e pacotes, e cada pedido exige perguntas diferentes.
+- [Softwell: PodDev, Maker 5 e Maker Academy](https://rubensbrito.com.br/projetos/softwell): PodDev, Maker 5 e Maker Academy. A vinheta do PodDev, o podcast da empresa, monta rostos com tiras de papel rasgado até chegar à marca.
+- [Villa Haus: Troca de coleção e flyer](https://rubensbrito.com.br/projetos/villa-haus): Troca de coleção e flyer. Loja de móveis e marcenaria. As peças deixam a foto do móvel ocupar o quadro e concentram a informação embaixo.
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/rubbritoo/)
+- [Mapa do site](https://rubensbrito.com.br/sitemap.xml)

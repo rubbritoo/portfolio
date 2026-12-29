@@ -1,0 +1,359 @@
+/* rodapé único, igual em todas as páginas (o gerador inclui antes do vidro.css) */
+footer.rodape {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 120px 24px;
+  background: none;
+  color: #111;
+}
+
+.rodape h2 {
+  max-width: none;
+  margin: 0 0 40px;
+  font: 500 clamp(34px, 5vw, 80px)/1.06 "General Sans", Arial, sans-serif;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.rodape .botao {
+  display: inline-flex;
+  align-items: center;
+  height: 52px;
+  padding: 0 24px;
+  border-radius: 26px;
+  background: #1f1f1f;
+  color: #fff;
+  font: 400 16px/1 "General Sans", Arial, sans-serif;
+  text-decoration: none;
+}
+
+.rodape .botao:hover {
+  background: #3a3a3a;
+}
+
+.rodape .botao:active {
+  background: #000;
+}
+
+.assina {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  align-items: center;
+  font: 400 14px/1.4 "General Sans", Arial, sans-serif;
+}
+
+.assina span {
+  text-align: left;
+  margin-right: auto;
+}
+
+.assina a {
+  display: inline-block;
+  padding: 10px 0;
+  margin: -10px 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.assina a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+.rodape a:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  .assina {
+    left: 16px;
+    right: 16px;
+    justify-content: center;
+  }
+
+  .assina span {
+    flex: 0 0 100%;
+    margin: 0;
+    text-align: center;
+  }
+}
+
+/* atalho do teclado: aparece só com foco */
+body > .pula {
+  position: fixed;
+  left: -999px;
+  top: 20px;
+  z-index: 60;
+  padding: 14px 18px;
+  border-radius: 22px;
+  background: #1f1f1f;
+  color: #fff;
+  font: 400 14px/16px "General Sans", Arial, sans-serif;
+  text-decoration: none;
+}
+
+body > .pula:focus {
+  left: 20px;
+}
+
+main:focus {
+  outline: none;
+}
+
+@media print {
+  .rodape {
+    display: none !important;
+  }
+}
+
+/* na inicial o rodapé fica dentro do palco dos textos finais, que já tem 24 px de respiro */
+.cenas .assina {
+  left: 0;
+  right: 0;
+  bottom: calc(24px + var(--barra, 0px));
+}
+
+.cenas .quadro-fixo {
+  padding: 0;
+}
+
+/* peça ampliada: a mesma na galeria da inicial e em galeria.html. Legenda, setas, "Ver o projeto"
+   e "Voltar à galeria" */
+dialog.amplia,
+dialog:has( > .visor) {
+  background: #0a0a0a;
+  color: #fff;
+}
+
+.amplia .faixa,
+.visor .barra {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin: 0;
+  padding: 20px 24px;
+  background: none;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+:is(.amplia .faixa, .visor .barra) p {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0 16px 0 0;
+  text-align: left;
+  font: 400 16px/1.4 "General Sans", Arial, sans-serif;
+  color: #fff;
+}
+
+:is(.amplia .faixa, .visor .barra) :is(a, button) {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 22px;
+  background: #ffffff1f;
+  color: #fff;
+  font: 400 14px/1 "General Sans", Arial, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+:is(.amplia .faixa, .visor .barra) :is(a, button):hover {
+  background: #ffffff38;
+  color: #fff;
+}
+
+:is(.amplia .faixa, .visor .barra) :is(a, button):active {
+  background: #ffffff14;
+  opacity: 1;
+}
+
+:is(.amplia .faixa, .visor .barra) a {
+  background: #fff;
+  color: #111;
+}
+
+:is(.amplia .faixa, .visor .barra) a:hover {
+  background: #dcdcdc;
+  color: #111;
+}
+
+:is(.amplia .faixa, .visor .barra) a:active {
+  background: #cfcfcf;
+}
+
+:is(.amplia .faixa, .visor .barra) .seta-a {
+  width: 44px;
+  padding: 0;
+}
+
+.seta-a svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+}
+
+:is(.amplia .faixa, .visor .barra) :is(a, button):focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+:is(.amplia .faixa, .visor .barra) [hidden] {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .amplia .faixa,
+  .visor .barra {
+    flex-wrap: wrap;
+    padding: 14px 16px 16px;
+  }
+
+  :is(.amplia .faixa, .visor .barra) p {
+    flex: 1 0 100%;
+    margin: 0 0 6px;
+  }
+
+  :is(.amplia .faixa, .visor .barra) :is(a, .volta-g) {
+    flex: 1 1 auto;
+    padding: 0 12px;
+  }
+}
+
+/* volta no topo do projeto (o texto e o destino vêm de mostra.js) */
+.volta-topo {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  margin: 0 0 20px;
+  padding: 0 18px 0 14px;
+  border-radius: 22px;
+  background: #fff;
+  color: #111;
+  font: 400 14px/1 "General Sans", Arial, sans-serif;
+  text-decoration: none;
+  flex: none;
+  transition: background-color 0.2s;
+}
+
+.volta-topo svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+}
+
+.volta-topo:hover {
+  background: #dcdcdc;
+}
+
+.volta-topo:active {
+  background: #cfcfcf;
+}
+
+.volta-topo:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.escura .volta-topo:focus-visible {
+  outline-color: #fff;
+}
+
+@media (max-width: 900px) {
+  .lado-txt .volta-topo {
+    order: 0;
+    margin: 0 16px 16px;
+  }
+}
+
+@media (max-height: 700px) and (min-width: 901px) {
+  .volta-topo {
+    margin-bottom: 12px;
+  }
+}
+
+/* inglês no celular: cada linha do título cabe inteira */
+@media (max-width: 480px) {
+  html[lang=en] .abre h1 {
+    font-size: min(36px, 9vw);
+    white-space: nowrap;
+  }
+}
+
+/* idioma: botão pequeno ao lado do menu, na mesma altura e no mesmo vidro */
+body > header > .lingua.lingua.lingua {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 0 8px;
+  border-radius: 22px;
+  font: 400 14px/1 "General Sans", Arial, sans-serif;
+  color: var(--vt, inherit);
+  text-decoration: none;
+  transition: transform 0.42s cubic-bezier(0.6, 0, 0.2, 1), background-color 0.3s, color 0.3s;
+}
+
+body > header .lingua:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+body > header .lingua:active {
+  opacity: 0.7;
+}
+
+body > header .lingua:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -6px;
+}
+
+@media (max-width: 380px) {
+  body > header .menu {
+    width: 156px;
+  }
+}
+
+@media (max-width: 350px) {
+  body > header .menu summary {
+    padding: 0 12px;
+  }
+
+  body > header > .lingua.lingua.lingua {
+    width: 40px;
+    margin-left: 6px;
+  }
+
+  body > header .acoes {
+    padding: 0 2px;
+  }
+}

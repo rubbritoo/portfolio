@@ -8,11 +8,10 @@ Site com projetos de web design e design gráfico, em português e inglês.
 
 ## O que tem aqui
 
-- Página inicial, galeria com filtros, currículo e páginas de projeto, cada uma com versão em inglês
+- Página inicial, lista de sites, galeria com filtros, currículo e páginas de projeto, cada uma com versão em inglês
 - HTML, CSS e JavaScript, sem framework
-- Parede de trabalhos animada na abertura, que leva à seção de sites conforme a rolagem
-- [Nuvem de Açúcar](https://rubensbrito.com.br/projetos/nuvem-de-acucar): mascote animada com GSAP e ScrollTrigger, que anda conforme a rolagem. Código em `site/projetos/nuvem/`
-- Botões para pausar as animações e respeito à opção de movimento reduzido do sistema
+- Animações ligadas à rolagem, com versão própria para computador e celular
+- Botão para pausar as animações e respeito à opção de movimento reduzido do sistema
 - Imagens em WebP e fontes servidas pelo próprio site
 - Cabeçalhos de segurança (CSP e HSTS) no `.htaccess`
 
@@ -21,13 +20,19 @@ Site com projetos de web design e design gráfico, em português e inglês.
 ```
 site/
   index.html      página inicial
+  todos.html      lista de sites
   galeria.html    galeria com filtros
   curriculo.html  currículo
   projetos/       uma página por projeto
   en/             versão em inglês
-  estilo.css      estilos
-  site.js         animações, filtros e visualizador
-  img/ video/ fonts/
+  conceito.css    estilos da página inicial
+  conceito.js     abertura da página inicial
+  sites.css/.js   seção dos sites
+  marcas.css/.js  seção das artes por cliente
+  galeria*        galeria e filtros
+  ui.css/.js      menu e botões, usados em todas as páginas
+  projeto.css     páginas de projeto
+  arte/ img/ video/ fonts/
 ```
 
 As páginas HTML saem de um gerador em Python, que não está neste repositório.
@@ -41,7 +46,7 @@ python3 -m http.server 8000
 
 Abra `http://localhost:8000`. Nesse servidor simples, os links sem `.html` não abrem: no site, quem resolve isso é o `.htaccess`.
 
-Os PDFs do currículo e a cena 3D da ILUMI Studio ficam só no site. Sem ela, o quadro da ILUMI aparece vazio na cópia local.
+Os PDFs do currículo e os arquivos da fonte General Sans ficam só no site. Na cópia local, o texto aparece em Arial e o botão de baixar o currículo não funciona.
 
 ## Direitos
 
