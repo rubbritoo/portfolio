@@ -201,7 +201,7 @@ summary:hover i {
   top: 0;
   height: 100vh;
   overflow: hidden;
-  background: radial-gradient(circle, #0000000d 1px, #0000 1.2px) 0 0/14px 14px var(--papel);
+  background: url(arte/grao.png?2) 0 0/300px var(--papel);
 }
 
 .noite,
